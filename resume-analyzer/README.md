@@ -28,6 +28,8 @@ streamlit run app.py
 
 Then open the local URL printed by Streamlit. On macOS/Linux, create the environment with `python3 -m venv .venv` and activate it with `source .venv/bin/activate`.
 
+To preview the dashboard without an API key, click **Preview dashboard with fictional sample**. The sample report is illustrative and does not call Gemini. For a real RAG ingestion, upload the included `sample_data/sample_resume.txt` and `sample_data/sample_job_description.txt`, set your own Gemini API key, and click **Analyze my resume**.
+
 ## Deploy
 
 Deploy this directory as a Streamlit Community Cloud app with `app.py` as the entry point. Add `GEMINI_API_KEY` and optionally `GEMINI_MODEL` under app secrets. Do not commit `.env` or the local `chroma_db/`; each uploaded resume is re-embedded when analyzed. Persistent Chroma storage is local to the running app instance.

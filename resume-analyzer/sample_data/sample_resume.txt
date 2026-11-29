@@ -1,0 +1,30 @@
+Jordan Lee
+Pune, India | jordan.lee@example.com | +91 90000 12345
+
+SUMMARY
+Software engineer with 3 years of experience building web applications and data APIs. Enjoys improving reliability, accessibility, and developer workflows.
+
+EDUCATION
+Bachelor of Technology in Computer Science, Pune Institute of Technology, 2022
+
+SKILLS
+Python, JavaScript, TypeScript, SQL, React, FastAPI, PostgreSQL, Git, Docker, REST APIs, unit testing
+
+EXPERIENCE
+Software Engineer, Northstar Labs, Pune | 2023–Present
+- Built React and TypeScript workflows used by 2,000 monthly customers.
+- Developed Python and FastAPI endpoints backed by PostgreSQL.
+- Added automated tests for payment and account flows, reducing repeat support issues.
+- Worked with product and design to improve keyboard navigation and screen-reader labels.
+
+Associate Software Engineer, Northstar Labs, Pune | 2022–2023
+- Maintained internal dashboards and data export jobs.
+- Improved slow SQL queries and documented common support procedures.
+
+PROJECTS
+Open-source issue dashboard | React, TypeScript, FastAPI
+- Created a small dashboard that groups repository issues by label and age.
+- Added API pagination and a Docker Compose setup for local development.
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner, 2024

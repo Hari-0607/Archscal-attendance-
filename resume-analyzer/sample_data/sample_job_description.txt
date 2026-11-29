@@ -1,0 +1,17 @@
+Software Engineer — Product Platform
+
+We are looking for a software engineer to build reliable product features and APIs with a collaborative team.
+
+Responsibilities
+- Develop and maintain Python services and REST APIs.
+- Build responsive user interfaces with React and TypeScript.
+- Design and optimize PostgreSQL data access.
+- Improve service observability, testing, and deployment reliability.
+- Participate in code reviews and communicate technical decisions.
+
+Qualifications
+- Professional experience with Python, React, TypeScript, and SQL.
+- Familiarity with FastAPI or a similar backend framework.
+- Experience with Docker and automated testing.
+- Cloud deployment experience (AWS preferred).
+- Familiarity with CI/CD, monitoring, and distributed systems is a plus.
