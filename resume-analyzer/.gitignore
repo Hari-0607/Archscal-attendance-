@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.venv/
+chroma_db/
+*.py[cod]
+.streamlit/secrets.toml
